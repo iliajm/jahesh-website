@@ -1,0 +1,2755 @@
+/* :root{
+  --text-color: white;
+}
+html{
+  font-size: 62.5%;
+}
+@font-face {
+  font-family: 'iransans';
+  
+  src: url('webfont.eot?#iefix') format('embedded-opentype'), IE6-IE8
+       url('./font/Iranian\ Sans.ttf')  format('truetype'), Safari, Android, iOS
+} */
+body {
+background-image: url(./image/پترن\ \(5\).png);
+
+  /* background-repeat: repeat;          تکرار پترن در تمام صفحه */
+  /* background-size: auto;              اندازه اصلی */
+       
+  /* background-attachment: fixed;       اختیاری: برای افکت پارالاکس */
+  /* overflow: hidden; */
+  /* font-family: iransans !important; */
+  direction: rtl !important;
+}
+
+.header-1{
+   
+}
+.header-logo{
+    direction: rtl;
+    background-color: aqua
+    ;
+    align-items: center;
+    /* width: 1440px;
+    height: 154px; */
+}
+.heaser-list-content{
+    /* gap: 3rem; */
+    /* margin: 0; */
+    /* margin-left: 2rem; */
+}
+/* .li-list{
+    list-style-type: none;
+    margin-left: 2rem; */
+    /* text-decoration: none; */
+/* } */
+.li-list-a{
+    text-decoration: none;
+    color: black;
+    white-space: nowrap;
+}
+.header-btn-content{
+    margin-right: 4rem;
+}
+.header-list {
+    /* margin-right: 10rem; */
+    justify-content: center;
+    margin-right: 5rem;
+}
+.header-logo-img{
+    /* margin-right: 2rem; */
+}
+.header-btn{
+    /* margin-right: 8rem; */
+}
+.hero-section img {
+    max-width: 100%;
+    height: auto;
+  }
+  .head-btn{
+    border-radius: 60px !important ;
+    padding: 10px !important;
+    background-color: #00D084 !important;
+  }
+
+  
+  .hero-section h2 {
+    font-size: 2rem;
+  }
+  
+  .hero-section p {
+    line-height: 2;
+  }
+.btn-section-1{
+  width: 140px;
+  height: 54px;
+border-radius: 60px !important ;
+padding: 10px !important;
+background-color: #00D084 !important;
+  }
+  .btn-section-2{
+    width: 140px;
+  height: 54px;
+    border-radius: 60px !important ;
+    padding: 10px !important;
+  }
+  .hero-section-2{
+    /* background-color: #00925d; */
+  }
+  .btn-moshavere{
+    margin-right: 2rem;
+  }
+  .all-why-ajans{
+    
+  }
+  .text-r-hero-section-2{
+    font-size: 6rem;
+    line-height: 175%;
+    font-weight: 800;
+    color: white;
+  }
+  /* .khadamat-box{
+    background-color: #00D084;
+  } */
+  /* استایل‌های اصلی بدون تغییر */ 
+  .services-wrapper { 
+    position: relative;
+     max-width: 1000px; 
+     height: 530px; 
+     margin: auto; 
+     background-image: url('./image/پترن.png');
+     background-repeat: no-repeat;
+     background-size: cover;
+    }
+
+.text-services-1 { 
+  margin-bottom: 32px; 
+}
+
+.img-services { 
+  margin-bottom: 0rem;
+ }
+
+.service-box { 
+  width: 285px;
+   height: 166px;
+   padding: 30px 20px;
+    background-color: white;
+    border-radius: 64px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    position: absolute; 
+    text-align: center; 
+    transition: 0.3s ease;
+    border: 1px solid #00D084;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+    
+     
+    
+  }
+
+.text-services-1-1 { 
+  color: white; 
+}
+
+/* موقعیت‌های پیش‌فرض دسکتاپ بزرگ */
+ .top-left { top: 0; left: 0; }
+
+.bottom-left { 
+  bottom: 0;
+  left: 0;
+   background-color: #00D084; 
+}
+
+.center-top {
+ top: 100px; 
+  left: 50%; 
+  transform: translateX(-50%);
+ background-color: #00D084;
+
+}
+
+.center-bottom { 
+top: 280px;
+left: 50%; 
+transform: translateX(-50%);
+ }
+
+.top-right { 
+  top: 0; 
+  right: 0;
+ }
+
+.bottom-right { 
+  bottom: 0; 
+  right: 0; 
+  background-color: #00D084;
+ }
+
+/* ریسپانسیو کردن برای سایزهای مختلف */ 
+@media (max-width: 992px) { 
+  .services-wrapper { 
+    height: auto; 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 20px; position: static; 
+  }
+
+.service-box { 
+  position: static; 
+  transform: none; 
+} 
+}
+
+@media (max-width: 768px) { 
+  .service-box { 
+    width: 90%; 
+  } 
+}
+
+@media (max-width: 576px) { 
+.service-box { 
+  width: 100%; padding: 20px 10px; 
+} 
+.img-services { 
+  margin-bottom: 1rem; 
+} 
+}
+
+@media (min-width: 1200px) { 
+  .services-wrapper 
+  { height: 530px; 
+  } 
+}
+
+.partners-section {
+  font-family: sans-serif;
+  background: #e8f7f3;
+  padding: 50px 20px;
+  text-align: center;
+  direction: rtl;
+}
+
+.partners-section h2 {
+  font-size: 24px;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.partners-section h2 span {
+  color: #2ca58d;
+}
+
+.logos-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.offset-row {
+  margin-top: 10px;
+  transform: translateX(40px); /* این خط باعث جابجایی ردیف دوم میشه */
+}
+
+.logo-box {
+  width: 220px;
+  height: 108px;
+  background-color: #fff;
+  border: 2px solid #2ca58d;
+  border-radius: 40px;
+  padding: 10px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  min-height: 60px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.logo-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.logo-box img {
+  max-height: 40px;
+  max-width: 100px;
+  object-fit: contain;
+}
+
+
+.btn-section-3{
+  width: 140px;
+  height: 54px;
+  
+  border-radius: 60px !important ;
+  padding: 10px !important;
+  background-color: #00D084 !important;
+    }
+    .btn-section-4{
+      width: 140px;
+      height: 54px;
+      border-radius: 60px !important ;
+      padding: 10px !important;
+    }
+    .pattern-bg {
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, #d4f4ec 30%, transparent 70%);
+      border-radius: 50%;
+      z-index: 1;
+    }
+    .floating-obj{
+      width: 300px;
+      height: 100px;
+      top: 26rem;
+    left: 5rem;
+     background: rgba(255, 255, 255, 0.85);
+      
+      /* backdrop-filter: blur(20px); */
+      
+      border-radius: 40px;
+      border: 1px #FFFFFF;
+      position: absolute;
+    }
+    .fixed-obj{
+      position: relative;
+    }
+    .fixed-obj-1 {
+      position: relative;
+    }
+    
+    .floating-obj-1 {
+      width: 206px;
+    height: 68px;
+      position: absolute;
+      top: 34rem;
+    left: 26rem;
+      background-color: white;
+      /* border-radius: 40px; */
+      border-radius: 35px 0 0 0px;
+      border: 1px solid #FFFFFF;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      
+    }
+    
+    .floating-obj-l-1 {
+      /* برای تنظیمات بیشتر می‌تونی اینجا استایل بدی */
+    }
+    
+    .floating-obj-r-1 {
+      background-color: #00D084;
+      border-radius: 50%;
+      padding: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 26px 26px 26px 0px;
+    }
+    
+    .floating-obj-r-1 img {
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+    }
+    /* .card-img{
+      border-radius: 35px;
+    } */
+    /* .card{
+      border-radius: 35px;
+    } */
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+      border-radius: 35px !important;
+      /* border-top-right-radius: 35px;
+      border-top-left-radius: 35px; */
+    }
+    .card {
+      border: none;
+      border-radius: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+      /* overflow: visible; */
+      /* border-radius: 35px !important; */
+    }
+
+
+    
+    .portfolio-btn {
+      border-radius: 20px;
+      padding: 0.4rem 1.2rem;
+    }
+    .portfolio-left{
+      margin-right: 1rem;
+      margin-top: 18px;
+      overflow: hidden;
+      /* display: none; */
+    }
+    .portfolio-left-box{
+     gap: 2rem;
+     /* width: 177px;
+     height: 55px; */
+     /* padding: 10rem; */
+    }
+    .portfolio-left .btn {
+      padding: 0px 0px;
+      text-align: center;
+        margin-top: 34px;
+      border-radius: 35px;
+      font-weight: 500;
+      white-space: nowrap;
+      gap: 4rem;
+      width: 190px;
+    }
+    .btn-p{
+      margin-top: 6px;
+      /* font-size: 10px; */
+    }
+    .portfolio{
+      background-color: #F0FFF9;
+    border-radius: 136px
+    }
+    .card-body{
+    border-right: 5px solid #09C580;
+     padding: 2px;
+    border-radius: 6px;
+    /* overflow: hidden; */
+    }
+    .card-body-1{
+      width: 100px;
+      /* overflow: hidden; */
+       
+    }
+    /* .btn{
+      
+    } */
+    
+    .customers-slider-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      overflow: hidden;
+      padding: 0 50px;
+    }
+    
+    .customers-slider {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      gap: 3rem;
+    }
+    
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: #00D084;
+      color: white;
+      border: none;
+      font-size: 30px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      z-index: 2;
+    }
+    
+    .slider-btn.prev {
+      right: 100%;
+      margin-right: -40px;
+    }
+    
+    .slider-btn.next {
+      left: 100%;
+      margin-left: -40px;
+    }
+    
+    .all-box-customers-2 {
+      position: relative;
+      background-color: #00D084;
+      color: white;
+      border-radius: 40px;
+      padding: 60px 20px 30px;
+      text-align: center;
+      width: 485px;
+      height: 167px;
+      margin: auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    
+    .customers-img {
+      position: absolute;
+      top: -40px;
+      left: 81%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background-color: white;
+      padding: 5px;
+    }
+    
+    .customers-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+    
+    .hed-text-customers-box {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: #e0e0e0;
+      padding: 0 10px;
+      margin-right: 102px;
+      margin-top: -49px;
+    }
+    
+    .customers-hed-tex p, .customers-hed-text {
+      margin: 0;
+      color: #fff;
+      font-weight: bold;
+    }
+    
+    .p-text-customers-box p {
+      font-size: 14px;
+      line-height: 2;
+      color: white;
+      margin-top: 10px;
+    }
+    
+    .p-text-customers-box {
+      margin-top: 2rem;
+    }
+
+
+    
+  .startups-section {
+  /* padding: 100px 0 150px; */
+  margin-top: 2rem;
+  width: 300px;
+  height: 300px;
+  position: relative;
+  z-index: 1;
+  background-color: #F0FFF9;
+  border-radius: 50px 50px 100px 100px;
+  /* background: linear-gradient(to bottom, rgba(0, 128, 96, 0.1) 0%, rgba(0, 128, 96, 0.1) 50%, #fff 50%); */
+}
+
+.startup-wrapper {
+  /* background: rgba(0, 128, 96, 0.1); سبز ملایم */
+  /* border-radius: 50px 50px 100px 100px; */
+  padding: 100px 30px 80px;
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-around;
+  /* flex-wrap: wrap; */
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+
+
+
+}
+
+
+
+.startup-box {
+  display: flex;
+  gap: 2rem ;
+  /* flex-direction: column; */
+  align-items: center;
+  /* margin: 15px; */
+  margin-top: -80px; /* این باعث میشه کارت‌ها از زمینه‌ی سبز بیان بیرون */
+}
+
+.card-box {
+  margin-bottom: 36px;
+  margin-right: 68px;
+  width: 234px;
+  height: 274px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  z-index: 3;
+  position: relative;
+}
+
+.circle-btn {
+  margin-top: -20px;
+  width: 45px;
+  height: 45px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  position: absolute;
+  top: 17rem;
+  left: 90px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 0;
+}
+.startup-box-all{
+  margin-top: -140px;
+}
+
+
+
+.all-articles-box{
+  margin-top: 10rem;
+}
+
+.right-text-article-2{
+  text-decoration: none;
+}
+.nav-text-articles{
+  display: flex;
+  justify-content: space-between;
+}
+/* .nav-text-articles-right{
+  display: flex;
+  justify-content: space-between;
+} */
+.articles-p{
+  line-height: 25px;
+  letter-spacing: 0%;
+  font-size: 16px;
+  width: 23rem;
+}
+.nav-text-articles-right{
+  gap: 10rem;
+}
+.articles-right-box-bottom{
+  margin-top: 12px;
+}
+.img-articles-right-1{
+  border-radius: 44px;
+}
+.articles-p{
+  margin-top: 20px;
+}
+.nav-text-articles-right {
+  margin-top: 19px;
+}
+.articles-box-right-all{
+  /* width: 23rem; */
+  background-color: #09C580;
+  box-shadow: 0px 25px 45px 0px #09C5800A;
+  border-radius: 40px;
+  height: 13rem;
+  padding-right: 1rem;
+  width: 23rem;
+  color: white;
+}
+.article-box-right-all-1{
+  padding: 20px 20px 20px 0;
+}
+.btn-article-right-1{
+  color: #09C580 !important;
+}
+
+
+
+
+
+.nav-text-articles{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+/* .nav-text-articles-right{
+  display: flex;
+  justify-content: space-between;
+} */
+.articles-p-1{
+  line-height: 25px;
+  letter-spacing: 0%;
+  font-size: 16px;
+  width: 23rem;
+}
+.nav-text-articles-right-1{
+  gap: 10rem;
+}
+.articles-right-box-bottom-1{
+  margin-top: 25px;
+}
+.img-articles-right-1{
+  border-radius: 44px;
+}
+.articles-p-1{
+  margin-top: 20px;
+}
+.nav-text-articles-right {
+  margin-top: 19px;
+}
+.articles-box-right-all{
+  /* width: 23rem; */
+  background-color: #09C580;
+  box-shadow: 0px 25px 45px 0px #09C5800A;
+  border-radius: 40px;
+  height: 13rem;
+  padding-right: 1rem;
+  width: 23rem;
+  color: white;
+}
+.article-box-right-all-1{
+  padding: 20px 20px 20px 0;
+}
+.btn-article-right-1-1{
+  color: white !important;
+}
+
+
+
+
+
+
+
+.consult-box {
+  background-color: #F0FFF9;
+}
+
+.consult-btn {
+  background-color: #00b894;
+  color: white;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+.consult-btn:hover {
+  background-color: #019874;
+}
+
+.crown-wrapper {
+  width: 306px;
+  height: 165px;
+  /* background-color: #F0FFF9; */
+  /* border-radius: 50%; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-32.12deg);
+  
+}
+.text-secondary-1{
+  font-size: 22px;
+  line-height: 100%;
+  font-weight: 500;
+}
+
+.crown-img {
+  width: 80%;
+  height: auto;
+}
+
+
+
+
+/* Footer Section Styling */
+.footer-section {
+  background-color: #f7f7f7; /* Light background for the overall footer area */
+  color: #333;
+  }
+  
+  /* About Us Card Styling */
+  .about-card {
+  background-color: #ffffff;
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: #555;
+  }
+  
+  .about-card .card-title {
+  color: #28a745; /* Green color for title */
+  font-weight: bold;
+  }
+  
+  .about-card .card-text {
+  line-height: 1.8;
+  font-size: 0.95rem;
+  }
+  
+  /* Social Icons Styling */
+  .social-icons .social-icon-link {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  background-color: #e9ecef; /* Light grey background */
+  color: #6c757d; /* Dark grey icon color */
+  font-size: 1.2rem;
+  text-align: center;
+  transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .social-icons .social-icon-link:hover {
+  background-color: #007bff; /* Blue on hover */
+  color: #fff;
+  }
+  
+  /* Green Background Section Styling */
+  .green-background-section {
+  background-color: #09C580 !important; /* Darker green */
+  border-radius: 15px; /* Rounded corners */
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex; /* Use flexbox to push contact info to bottom */
+  flex-direction: column;
+  justify-content: space-between; /* Distribute space vertically */
+  }
+  
+  .green-background-section .section-title {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* Underline for titles */
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  }
+  
+  .green-background-section .footer-list {
+  padding-right: 0; /* Remove default padding for ul */
+  }
+  
+  .green-background-section .footer-list li {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  }
+  
+  .green-background-section .footer-list li:last-child {
+  margin-bottom: 0;
+  }
+  
+  /* Contact Info Styling (Email & Phone) */
+  .contact-info {
+  background-color: rgba(255, 255, 255, 0.2); /* Transparent white background */
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-top: auto; /* Push to bottom if flex-direction column */
+  }
+  
+  .contact-info .contact-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #fff; /* Placeholder background */
+  }
+  
+  .contact-info .email-text,
+  .contact-info .phone-text {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  }
+  
+  .contact-info .phone-icon {
+  font-size: 1.2rem;
+  color: #fff;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 991.98px) { /* Medium devices and down */
+  .order-lg-1 {
+  order: 1 !important; /* Green section comes first on smaller screens */
+  }
+  .order-lg-2 {
+  order: 2 !important; /* About Us section comes second */
+  }
+  .green-background-section {
+  margin-bottom: 20px; /* Space between green and about us sections */
+  }
+  }
+  
+  @media (max-width: 767.98px) { /* Small devices and down */
+  .green-background-section .row > div {
+  text-align: center; /* Center align content in columns */
+  }
+  .green-background-section .section-title {
+  border-bottom: none; /* Remove underline for titles on very small screens */
+  padding-bottom: 0;
+  }
+  .contact-info {
+  flex-direction: column; /* Stack contact info vertically */
+  align-items: center;
+  }
+  .contact-info > div {
+  margin-bottom: 10px;
+  }
+  .contact-info > div:last-child {
+  margin-bottom: 0;
+  }
+  }
+
+
+  .section-title {
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #00c39a;
+  }
+  
+  .work-box {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    transition: 0.3s;
+    width: 316px;
+  height: 225px;
+  }
+  
+  .work-box:hover {
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  }
+  
+  .work-box img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .work-label {
+    padding: 10px 15px;
+    font-size: 14px;
+    color: #555;
+    border-right: 4px solid #00c39a;
+  }
+  
+  .filter-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  }
+  .work-box-all{
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+
+
+ 
+  /* khadamat css  */
+
+  .feature-box {
+    direction: rtl;
+  }
+  
+  .inner-box {
+    background: #e3f4ee;
+    border: 1px solid #00a76f;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .feature-item {
+    margin-bottom: 30px;
+  }
+  
+  .feature-title {
+    font-weight: bold;
+    font-size: 18px;
+    color: #004d40;
+    margin-bottom: 10px;
+    position: relative;
+    padding-right: 20px;
+  }
+  
+  .feature-title::before {
+    content: "|";
+    color: #00a76f;
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  
+  .feature-text {
+    font-size: 14px;
+    line-height: 2;
+    color: #333;
+  }
+  
+  .more-link-wrapper {
+    margin-top: 10px;
+  }
+  
+  .more-link {
+    color: #00a76f;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+
+
+
+
+  
+
+  .features-section {
+    text-align: center;
+    direction: rtl;
+  }
+  
+  .section-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .title-icon {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .features-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5rem;
+  }
+  
+  .feature-card {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1.5px solid #00a76f;
+    border-radius: 25px;
+    padding: 20px;
+    width: 320px;
+    box-shadow: 0 4px 12px rgba(0, 128, 96, 0.1);
+    text-align: right;
+    transition: 0.3s;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .icon-box {
+    flex-shrink: 0;
+    margin-left: 20px;
+  }
+  
+  .feature-icon {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .text-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .floating-obj-1-1{
+    width: 300px;
+    height: 100px;
+    top: 23rem;
+    left: 5rem;
+    background: rgba(255, 255, 255, 0.85);
+    /* backdrop-filter: blur(20px); */
+    border-radius: 40px;
+    border: 1px #FFFFFF;
+    position: absolute;
+  }
+  
+  /* .feature-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #004d40;
+    margin-bottom: 10px;
+  }
+  
+  .feature-text {
+    font-size: 14px;
+    color: #333;
+  } */
+
+
+/* General Styling */
+body {
+  font-family: 'Arial', sans-serif; /* Adjust font as needed */
+  direction: rtl; /* For right-to-left languages */
+  text-align: right; /* Default text alignment for RTL */
+  background-color: #f0f2f5; /* Light grey background - نزدیک به تصویر */
+}
+
+.container-fluid {
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+/* Header Section */
+.header-section {
+  background-color: #e3f2fd; /* Light blue background - نزدیک به تصویر */
+  border-bottom: 1px solid #cce5ff;
+  color: #6c757d;
+  font-size: 0.9rem;
+  border-radius: 0 0 10px 10px; /* گوشه‌های پایین گرد */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Main Content Area adjustments for RTL layout */
+.main-content {
+  /* Bootstrap's justify-content-center helps with spacing if needed, but columns handle the main layout */
+  padding: 0 15px; /* Add some padding to the main content row */
+}
+
+/* Sidebar Section (now on the right) */
+.sidebar-section {
+  background-color: transparent; /* Changed to transparent, inner boxes have color */
+  padding-left: 15px; /* Adjust padding as needed */
+  padding-right: 15px; /* Adjust padding as needed */
+}
+
+.search-box, .newsletter-signup {
+  background-color: #ffffff; /* White background for the boxes */
+  border: none; /* Remove default border */
+  padding: 20px;
+  border-radius: 8px; /* Rounded corners */
+  margin-bottom: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05); /* Soft shadow */
+}
+
+.search-box .form-control,
+.newsletter-signup .form-control {
+  border-radius: 5px;
+  border: 1px solid #e0e0e0; /* Lighter border color */
+  padding: 10px 15px;
+  background-color: #f7f7f7; /* Light grey background for inputs */
+}
+
+.btn-search {
+  background-color: #28a745; /* Green color for search button */
+  color: white;
+  border-radius: 5px;
+  padding: 10px 15px;
+  border: none;
+  display: flex; /* For icon alignment */
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-search:hover {
+  background-color: #218838;
+}
+
+.custom-checkbox .form-check-input {
+  border-radius: 3px; /* Slightly rounded for square look */
+  border: 1px solid #ced4da;
+  float: right; /* Align checkbox to the right for RTL */
+  margin-right: 0; /* Reset default margin */
+  margin-left: 0.5em; /* Space between checkbox and label */
+}
+
+.custom-checkbox .form-check-input:checked {
+  background-color: #28a745; /* Green checkmark */
+  border-color: #28a745;
+}
+
+.custom-checkbox .form-check-label {
+  padding-right: 0; /* Reset default padding */
+  padding-left: 5px; /* Adjust for RTL */
+}
+
+.btn-subscribe {
+  border-radius: 5px;
+  padding: 10px 0;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background-color: #09C580;
+  color: white;
+}
+
+.btn-subscribe:hover {
+  background-color: #218838;
+}
+
+/* Articles Section (now on the left) */
+.articles-section {
+  background-color: transparent; /* Background for this column, cards have their own */
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.articles-section h3 {
+  color: #343a40;
+  font-weight: bold;
+  margin-bottom: 30px; /* More space below heading */
+}
+
+.article-card {
+  border: 1px solid #e9ecef; /* Light border */
+  border-radius: 8px; /* Rounded corners */
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Soft shadow */
+  transition: transform 0.2s ease-in-out;
+  background-color: #ffffff; /* White background for cards */
+}
+
+.article-card:hover {
+  transform: translateY(-5px);
+}
+
+.article-card .card-img-top {
+  width: 100%;
+  height: 200px; /* Fixed height for consistency */
+  object-fit: cover;
+  border-bottom: 1px solid #e9ecef; /* Separator for image */
+}
+
+.article-card .card-body {
+  padding: 15px;
+  text-align: right; /* Ensure text is right-aligned */
+}
+
+.article-card .card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #343a40;
+  margin-bottom: 10px;
+}
+.article-card .card-text {
+  font-size: 0.95rem;
+  color: #6c757d;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.article-card .card-footer {
+  background-color: #f7f7f7; /* Lighter background for footer */
+  border-top: 1px solid #e9ecef;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.article-date {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.btn-view-more {
+  background-color: #28a745; /* Green color for view more button */
+  color: white;
+  border-radius: 5px;
+  padding: 8px 20px;
+  text-decoration: none; /* Remove underline from anchor tag */
+  transition: background-color 0.2s ease-in-out;
+  font-weight: bold;
+  background-color: #09C580;
+  color: white;
+}
+
+.btn-view-more:hover {
+  background-color: #218838;
+  color: white; /* Ensure text color remains white on hover */
+}
+
+/* Responsive adjustments using Bootstrap's grid system */
+/* For extra small devices (phones, less than 576px) - col-12 */
+/* For small devices (phones, 576px and up) - col-sm-12 for both (stacked) */
+/* For medium devices (tablets, 768px and up) - col-md-4 for sidebar, col-md-8 for articles */
+/* For large devices (desktops, 992px and up) - col-lg-3 for sidebar, col-lg-9 for articles */
+
+@media (max-width: 767.98px) {
+  .sidebar-section {
+      margin-top: 20px; /* Add space above sidebar when stacked */
+  }
+  .articles-section h3 {
+      text-align: center !important; /* Center align heading on small screens */
+  }
+  /* Order is handled by order-sm-* classes in HTML */
+}
+
+
+
+
+
+
+
+.header-1{
+       
+}
+.header-logo{
+    direction: rtl;
+    background-color: aqua;
+    align-items: center;
+    /* width: 1440px;
+    height: 154px; */
+}
+.heaser-list-content{
+    /* gap: 3rem; */
+    /* margin: 0; */
+    /* margin-left: 2rem; */
+}
+/* .li-list{
+    list-style-type: none;
+    margin-left: 2rem; */
+    /* text-decoration: none; */
+/* } */
+.li-list-a{
+    text-decoration: none;
+    color: black;
+    white-space: nowrap;
+}
+.header-btn-content{
+    margin-right: 4rem;
+}
+.header-list {
+    /* margin-right: 10rem; */
+    justify-content: center;
+    margin-right: 5rem;
+}
+.header-logo-img{
+    /* margin-right: 2rem; */
+}
+.header-btn{
+    /* margin-right: 8rem; */
+}
+.head-btn {
+  border-radius: 60px !important;
+  padding: 10px !important;
+  background-color: #00D084 !important;
+}
+
+.navbar{
+    justify-content: space-between !important;
+}
+.navbar-brand{
+    display: flex !important;
+}
+
+
+
+
+
+
+
+
+/* استایل برای بخش هدر */
+.header-section {
+background-color: #ffffff;
+padding: 15px 0;
+border-bottom: 1px solid #e0e0e0;
+}
+.header-section .navbar-brand {
+
+font-weight: bold;
+color: #000;
+}
+.header-section .nav-link {
+color: #6c757d;
+}
+.header-section .nav-link.active {
+color: #007bff; /* رنگ آبی بوت‌استرپ */
+font-weight: bold;
+}
+
+/* استایل برای بخش جایگاه عکس */
+.image-placeholder-section {
+background-color: #28a745; /* رنگ سبز از تصویر شما */
+width: 1167px;
+height: 443px;
+display: flex;
+justify-content: center; /* متن را افقی وسط چین می‌کند */
+align-items: center; /* متن را عمودی وسط چین می‌کند */
+color: #ffffff; /* رنگ متن سفید */
+font-size: 2rem; /* اندازه فونت */
+text-align: center; /* تراز متن */
+margin-top: 20px; /* فاصله از بالای هدر */
+border-radius: 5rem; /* گوشه‌های گرد */
+box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* سایه ملایم */
+}
+.all-img-kasbokar{
+margin-left: 3rem !important;
+}
+
+/* رسپانسیو بودن: تنظیمات برای صفحه نمایش‌های کوچکتر */
+@media (max-width: 768px) {
+.image-placeholder-section {
+    font-size: 1.5rem;
+    min-height: 250px;
+}
+}
+
+@media (max-width: 576px) {
+.image-placeholder-section {
+    font-size: 1.2rem;
+    min-height: 200px;
+}
+}
+
+
+
+
+
+
+
+
+/* Team Section Styling */
+.team-section {
+/* background-color: #f0f2f5; Match the background of the image */
+padding-top: 5rem; /* More padding at top */
+padding-bottom: 5rem; /* More padding at bottom */
+}
+
+.team-title {
+color: #333;
+font-size: 2.2rem;
+font-weight: 700; /* Bold for Vazirmatn */
+margin-bottom: 4rem; /* More space below the title */
+}
+
+/* Team Member Card Styling */
+.team-member-card {
+border-radius: 44px !important;
+border: none; /* Remove default card border */
+border-radius: 15px; /* Rounded corners for the whole card */
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Softer shadow */
+background-color: #fff;
+overflow: hidden; /* Important for rounded corners and curved header */
+position: relative; /* For proper positioning of elements */
+}
+
+.card-header-bg {
+background-color: #28a745; /* Green background */
+height: 150px; /* Adjust height as needed */
+border-top-left-radius: 15px;
+border-top-right-radius: 15px;
+position: relative;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-bottom: 80px; /* Push content down to make space for image overlap */
+}
+
+/* Creating the curve at the bottom of card-header-bg */
+.card-header-bg::after {
+content: '';
+position: absolute;
+bottom: -50px; /* Adjust to control the curve depth */
+left: 0;
+width: 100%;
+height: 100px; /* Height of the curve shape */
+background-color: #28a745; /* Same green color */
+border-radius: 0 0 50% 50% / 0 0 100% 100%; /* Creates the elliptical curve */
+transform: translateY(0); /* Ensure it's in place */
+z-index: 1; /* Below the image */
+}
+
+.team-member-img {
+width: 150px; /* Adjust size as needed */
+height: 150px; /* Adjust size as needed */
+border-radius: 50%; /* Make image circular */
+object-fit: cover; /* Ensures image fills the circle without distortion */
+border: 5px solid #fff; /* White border around image */
+position: absolute; /* Position relative to .card-header-bg */
+bottom: -75px; /* Half of image height to center it on the curve */
+left: 50%;
+transform: translateX(-50%); /* Center horizontally */
+z-index: 2; /* Above the curve */
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Shadow for image */
+}
+
+.team-member-card .card-body {
+padding: 1rem 1.5rem 1.5rem; /* Adjust padding */
+position: relative; /* For z-index of content */
+z-index: 3; /* Ensure text is above curve */
+}
+
+.member-name {
+color: #333;
+font-size: 1.35rem;
+font-weight: 700; /* Bold */
+margin-bottom: 5px;
+}
+
+.member-role {
+color: #777; /* Softer color for the role */
+font-size: 0.95rem;
+font-weight: 400; /* Regular weight */
+margin-bottom: 15px; /* Space before description */
+}
+
+.member-description {
+color: #666;
+font-size: 0.9rem;
+line-height: 1.7;
+min-height: 70px; /* Ensure consistent height for description */
+margin-bottom: 25px; /* Space before button */
+}
+
+/* Custom Button Styling */
+.custom-profile-btn {
+background-color: #09C580 !important ; /* Green background */
+border: none; /* No border */
+color: #fff;
+font-weight: bold;
+padding: 12px 35px; /* More padding */
+border-radius: 10px; /* More rounded corners */
+transition: background-color 0.3s ease;
+width: fit-content; /* Adjust width to content */
+display: inline-block; /* Ensure it respects padding/width */
+}
+
+.custom-profile-btn:hover {
+background-color: #218838; /* Darker green on hover */
+color: #fff; /* Keep text white on hover */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) { /* Medium devices (tablets) and down */
+.team-title {
+    font-size: 2rem;
+}
+}
+@media (max-width: 767.98px) { /* For small devices (tablets, phones) */
+.team-title {
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+}
+.team-member-card {
+    max-width: 350px; /* Limit card width on smaller screens */
+    margin-left: auto;
+    margin-right: auto;
+}
+}
+
+@media (max-width: 575.98px) { /* For extra small devices (phones) */
+.team-title {
+    font-size: 1.6rem;
+}
+.team-member-img {
+    width: 120px;
+    height: 120px;
+    bottom: -60px; /* Adjust image position for smaller size */
+}
+.card-header-bg {
+    height: 120px;
+    margin-bottom: 60px;
+}
+.card-header-bg::after {
+    bottom: -40px; /* Adjust curve position */
+    height: 80px;
+}
+.member-name {
+    font-size: 1.2rem;
+}
+.member-role {
+    font-size: 0.9rem;
+}
+.member-description {
+    font-size: 0.85rem;
+}
+.custom-profile-btn {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+}
+}
+
+
+
+
+
+
+
+.section-box {
+background-color: white;
+padding: 30px;
+border-radius: 12px;
+/* box-shadow: 0 2px 10px rgba(0,0,0,0.1); */
+}
+
+.section-title {
+color: #1BA94C;
+font-weight: bold;
+font-size: 1.5rem;
+border-right: 3px solid #1BA94C;
+padding-right: 10px;
+margin-bottom: 20px;
+}
+
+.section-text {
+color: #444;
+line-height: 2;
+font-size: 1rem;
+}
+
+
+
+
+
+.features-section {
+text-align: center;
+direction: rtl;
+}
+
+.section-title {
+font-size: 24px;
+font-weight: bold;
+margin-bottom: 40px;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+}
+
+.title-icon {
+width: 24px;
+height: 24px;
+}
+
+.features-wrapper {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 5rem;
+}
+
+.feature-card {
+display: flex;
+align-items: center;
+background: white;
+border: 1.5px solid #00a76f;
+border-radius: 25px;
+padding: 20px;
+width: 320px;
+box-shadow: 0 4px 12px rgba(0, 128, 96, 0.1);
+text-align: right;
+transition: 0.3s;
+}
+
+.feature-card:hover {
+transform: translateY(-5px);
+}
+
+.icon-box {
+flex-shrink: 0;
+margin-left: 20px;
+}
+
+.feature-icon {
+width: 60px;
+height: 60px;
+}
+
+.text-box {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+}
+
+.feature-title {
+font-size: 16px;
+font-weight: bold;
+color: #004d40;
+margin-bottom: 10px;
+}
+
+.feature-text {
+font-size: 14px;
+color: #333;
+}
+
+
+
+
+
+
+
+
+/* body {
+direction: rtl;
+font-family: 'Vazir', sans-serif;
+background-color: #f0f0f0;
+padding: 30px;
+} */
+
+.form-section {
+background-color: #e8fdf5;
+padding: 40px;
+border-radius: 30px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.form-control {
+border-radius: 15px;
+border: 1px solid #c2f0dd;
+}
+
+.btn-submit-darbarema {
+/* background-color: #00c17b; */
+color: white !important;
+border-radius: 25px;
+padding: 10px 30px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+transition: 0.3s;
+position: absolute;
+bottom: 15px;
+right: 15px;
+z-index: 2;
+background-color: #09C580 !important;
+
+}
+
+.btn-submit:hover {
+background-color: #00a76a;
+}
+
+
+
+textarea {
+position: relative;
+padding-bottom: 60px; /* جا برای دکمه */
+}
+
+
+
+
+
+.green-box {
+  background: linear-gradient(to bottom, #1aad58, #0b9449);
+  border-radius: 2rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.text-justify {
+  text-align: justify;
+}
+
+
+
+
+
+
+
+
+
+
+/* Section Title */
+.section-title {
+text-align: center;
+margin-bottom: 40px; /* فاصله از کارت‌ها */
+font-size: 2rem; /* اندازه بزرگتر برای عنوان */
+font-weight: bold;
+color: #333;
+padding-top: 30px; /* فاصله از بالای صفحه */
+margin-top: 0;
+}
+
+/* Related Work Card Styles */
+.related-work-card {
+background-color: #fff; /* پس‌زمینه سفید برای کارت */
+border-radius: 15px; /* گرد کردن گوشه‌های کارت */
+box-shadow: 0 4px 15px rgba(0,0,0,.08); /* سایه جذاب */
+overflow: hidden; /* مهم برای اینکه محتوا از گوشه‌های گرد بیرون نزند */
+margin-bottom: 30px; /* فاصله بین کارت‌ها در ردیف‌های مختلف */
+transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* انیمیشن هاور */
+}
+
+.related-work-card:hover {
+transform: translateY(-8px); /* حرکت به بالا هنگام هاور */
+box-shadow: 0 8px 25px rgba(0,0,0,.15); /* سایه بیشتر هنگام هاور */
+}
+
+/* Card Thumbnail Image Area */
+.card-thumbnail {
+width: 100%;
+height: 200px; /* ارتفاع ثابت برای تصاویر */
+background-size: cover; /* تصویر کل کادر را پر کند */
+background-position: center; /* تصویر در مرکز کادر قرار گیرد */
+background-repeat: no-repeat;
+border-radius: 15px 15px 0 0; /* گرد کردن گوشه‌های بالایی */
+}
+
+/* Specific background images for thumbnails (replace with your actual image paths) */
+/* فرض کنید پوشه‌ای به نام 'images' دارید و تصاویر در آن هستند */
+.thumbnail-enova {
+background-image: url('images/enova.png');
+}
+.thumbnail-canada {
+background-image: url('images/canada.png');
+}
+.thumbnail-design {
+background-image: url('images/design.png');
+}
+
+
+/* Card Body Content Area */
+.related-work-card .card-body {
+padding: 20px 25px; /* پدینگ داخلی */
+display: flex; /* استفاده از فلکس باکس برای تراز کردن خط سبز و متن */
+align-items: center; /* تراز عمودی آیتم‌ها در مرکز */
+text-align: right; /* متن در body به راست تراز شود */
+}
+
+/* Green Border Indicator */
+.card-body .border-indicator {
+width: 5px; /* عرض خط */
+height: 50px; /* ارتفاع خط */
+background-color: #28a745; /* رنگ سبز */
+border-radius: 2.5px; /* گرد کردن گوشه‌های خط */
+margin-right: 15px; /* فاصله از متن (در RTL) */
+flex-shrink: 0; /* جلوگیری از کوچک شدن این عنصر */
+}
+
+/* Text Content within Card Body */
+.card-body .text-content {
+flex-grow: 1; /* اجازه رشد به محتوای متنی برای پر کردن فضای باقی‌مانده */
+}
+
+.related-work-card .card-title {
+font-size: 1.15rem;
+font-weight: bold;
+color: #555;
+margin-bottom: 5px;
+line-height: 1.4; /* فاصله خطی */
+}
+
+.related-work-card .card-text {
+font-size: 0.95rem;
+color: #888;
+margin-bottom: 0; /* حذف margin پیش فرض پاراگراف */
+}
+
+/* Carousel Indicators (Dots at the Bottom) */
+.carousel-indicators-custom {
+display: flex;
+justify-content: center;
+margin-top: 40px; /* فاصله از کارت‌ها */
+margin-bottom: 50px; /* فاصله از پایین صفحه */
+}
+
+.carousel-indicators-custom button {
+width: 12px; /* اندازه دایره */
+height: 12px; /* اندازه دایره */
+border-radius: 50%; /* دایره‌ای کردن */
+background-color: #ccc; /* رنگ دایره‌های غیر فعال */
+border: none;
+margin: 0 6px; /* فاصله بین دایره‌ها */
+cursor: pointer;
+opacity: 0.7;
+transition: background-color 0.3s, opacity 0.3s;
+}
+
+.carousel-indicators-custom button.active {
+background-color: #28a745; /* رنگ دایره فعال (سبز) */
+opacity: 1;
+transform: scale(1.2); /* کمی بزرگتر شدن دایره فعال */
+}
+
+/* Media Queries for fine-tuning responsive behavior if needed
+(Though Bootstrap's col classes handle most of it) */
+@media (max-width: 575.98px) {
+/* Extra small devices (portrait phones) */
+.section-title {
+  font-size: 1.6rem;
+}
+.related-work-card .card-body {
+  padding: 15px 20px;
+}
+}
+@media (min-width: 1200px) {
+/* Extra large devices (large desktops) */
+.container {
+  max-width: 1200px; /* مثلاً برای محدود کردن عرض در صفحه نمایش‌های خیلی بزرگ */
+}
+}
+
+
+
+
+
+
+.form-section {
+background-color: #e8fdf5;
+padding: 40px;
+border-radius: 30px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.form-control {
+border-radius: 15px;
+border: 1px solid #c2f0dd;
+}
+
+.btn-submit-darbarema {
+/* background-color: #00c17b; */
+color: white !important;
+border-radius: 25px;
+padding: 10px 30px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+transition: 0.3s;
+position: absolute;
+bottom: 15px;
+right: 15px;
+z-index: 2;
+background-color: #09C580 !important;
+
+}
+
+.btn-submit:hover {
+background-color: #00a76a;
+}
+
+
+
+textarea {
+position: relative;
+padding-bottom: 60px; /* جا برای دکمه */
+}
+
+
+@media (max-width: 992px) { /* Medium devices and down */
+ .articles-box-left{
+  margin-right: 1px;
+ }
+  }
+  
+ @media (max-width: 768px) { /* Small devices and down */
+  .all-articles{
+    margin-top: 27rem;
+
+  }
+}
+@media (max-width: 500px) { /* Small devices and down */
+  .all-articles{
+    margin-top: 69rem;
+
+  }
+}
+
+/* vorod */
+
+
+body{
+  direction: rtl;
+}
+.all-all{
+  overflow: hidden;
+  display: flex
+;
+  justify-content: center;
+}
+
+
+
+.a-vorod-sabtnam{
+  text-decoration: none;
+    color: white;
+}
+.a-vorod-sabtnam-1{
+  text-decoration: none;
+  color:#09C580 ;
+}
+
+
+
+
+
+
+
+    .figma-9-log-in-box{
+      display: flex;
+      justify-content: center;
+      background-color:#09C580;
+      width: 350px !important;
+      border-radius: 25px;
+      margin-top:10rem;
+    }
+    .figma-9-log-in-box-2{
+      width: 85%;
+    }
+    .figma-9-log-in-box-title{
+      justify-content: center;
+      border-bottom: 1px solid white;
+      gap: 2rem;
+    }
+    .figma-9-log-in-box-title p{
+      font-size: 2.4rem;
+      color: white;
+    }
+    .figma-9-log-in-box-username-box p{
+      padding: 1rem 1rem 1rem 0;
+      font-size: 1.4rem;
+      color: white;
+    }
+    .figma-9-log-in-box-username-box input{
+      margin: 1rem 1rem 1rem 0;
+      width: 90%;
+      padding: 1rem;
+      border-radius: 14px;
+      border: 1px solid #ababab;
+    }
+    .figma-9-log-in-box-password-box p{
+      padding: 1rem 1rem 1rem 0;
+      font-size: 1.4rem;
+      color: white;
+    }
+    .figma-9-log-in-box-password-box input{
+      margin: 1rem 1rem 1rem 0;
+      width: 90%;
+      padding: 1rem;
+      border-radius: 14px;
+      border: 1px solid #ababab;
+    }
+    .figma-9-log-in-box-btn-box{
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 5rem;
+    }
+    .figma-9-log-in-box-btn-1{
+      padding: 1rem 3rem 1rem 3rem;
+      border-radius: 14px;
+      font-size: 1.4rem;
+      background-color: #005f3c;
+      color: #ffffff;
+      border: none;
+    }
+     .figma-9-log-in-box-btn-2{
+      padding: 1rem 3rem 1rem 3rem;
+      border-radius: 14px;
+      font-size: 1.4rem;
+      background-color: #ffffff;
+      color: #008f5b;
+      border: none;
+    }
+    /* sabtnam */
+   
+  
+  
+  body{
+      direction: rtl;
+  }
+  .all-all{
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+  }
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+        .figma-10-sign-up-box{
+          display: flex;
+          justify-content: center;
+          background-color:#09C580;
+          width: 350px !important;
+          border-radius: 25px;
+          margin-top:10rem;
+        }
+        .figma-10-sign-up-box-2{
+          width: 85%;
+        }
+        .figma-10-sign-up-box-title{
+          justify-content: center;
+          border-bottom: 1px solid white;
+          gap: 2rem;
+        }
+        .figma-10-sign-up-box-title p{
+          font-size: 2.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-password-box p{
+          padding: 1rem 1rem 1rem 0;
+          font-size: 1.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-password-box input{
+          margin: 1rem 1rem 1rem 0;
+          width: 90%;
+          padding: 1rem;
+          border-radius: 14px;
+          border: 1px solid #ababab;
+      }
+        .figma-10-sign-up-box-username-box p{
+          padding: 1rem 1rem 1rem 0;
+          font-size: 1.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-username-box input{
+          margin: 1rem 1rem 1rem 0;
+          width: 90%;
+          padding: 1rem;
+          border-radius: 14px;
+          border: 1px solid #ababab;
+        }
+        .figma-10-sign-up-box-password-box p{
+          padding: 1rem 1rem 1rem 0;
+          font-size: 1.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-password-box input{
+          margin: 1rem 1rem 1rem 0;
+          width: 90%;
+          padding: 1rem;
+          border-radius: 14px;
+          border: 1px solid #ababab;
+        }
+        .figma-10-sign-up-box-btn-box{
+          justify-content: center;
+          gap: 1rem;
+          margin-bottom: 5rem;
+        }
+        .figma-10-sign-up-box-btn-1{
+          padding: 1rem 3rem 1rem 3rem;
+          border-radius: 14px;
+          font-size: 1.4rem;
+          background-color: #005536;
+          color: #ffffff;
+          border: none;
+        }
+         .figma-10-sign-up-box-btn-2{
+          padding: 1rem 3rem 1rem 3rem;
+          border-radius: 14px;
+          font-size: 1.4rem;
+          background-color: #ffffff;
+          color: #09C580;
+          border: none;
+        }
+       
+  
+  
+  
+         .figma-10-sign-up-box-name-box p{
+          padding: 1rem 1rem 1rem 0;
+          font-size: 1.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-name-box input{
+          margin: 1rem 1rem 1rem 0;
+          width: 90%;
+          padding: 1rem;
+          border-radius: 14px;
+          border: 1px solid #ababab;
+        }
+         .figma-10-sign-up-box-last-name-box p{
+          padding: 1rem 1rem 1rem 0;
+          font-size: 1.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-last-name-box input{
+          margin: 1rem 1rem 1rem 0;
+          width: 90%;
+          padding: 1rem;
+          border-radius: 14px;
+          border: 1px solid #ababab;
+        }
+         .figma-10-sign-up-box-address-box p{
+          padding: 1rem 1rem 1rem 0;
+          font-size: 1.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-address-box input{
+          margin: 1rem 1rem 1rem 0;
+          width: 90%;
+          padding: 1rem;
+          border-radius: 14px;
+          border: 1px solid #ababab;
+        }
+         .figma-10-sign-up-box-number-box p{
+          padding: 1rem 1rem 1rem 0;
+          font-size: 1.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-number-box input{
+          margin: 1rem 1rem 1rem 0;
+          width: 90%;
+          padding: 1rem;
+          border-radius: 14px;
+          border: 1px solid #ababab;
+        }
+         .figma-10-sign-up-box-email-box p{
+          padding: 1rem 1rem 1rem 0;
+          font-size: 1.4rem;
+          color: white;
+        }
+        .figma-10-sign-up-box-email-box input{
+          margin: 1rem 1rem 1rem 0;
+          width: 90%;
+          padding: 1rem;
+          border-radius: 14px;
+          border: 1px solid #ababab;
+        }
+  
+
+
+
+
+        /* General Styling (Keep previous general styles or adapt them) */
+body {
+  font-family: 'Arial', sans-serif;
+  direction: rtl;
+  text-align: right;
+  background-color: #f0f2f5; /* Light grey background for the whole page */
+}
+
+.container {
+  max-width: 1200px; /* Max width for the content for better readability */
+}
+
+/* Contact Section Styling */
+.contact-section {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.contact-info-col,
+.contact-form-col {
+  padding: 15px; /* Add some padding to the columns themselves */
+}
+
+.contact-info-card {
+background-color: #07C17D;
+  color: white;
+  border-radius: 50px; /* More rounded corners */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Stronger shadow */
+  padding: 30px !important; /* Override Bootstrap's p-4 to give more padding */
+  display: flex; /* Flexbox for vertical alignment */
+  flex-direction: column;
+  justify-content: space-between; /* Pushes content to top and bottom */
+}
+
+.contact-info-card h4 {
+  font-weight: bold;
+  color: white;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+.contact-list {
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px; /* More space between list items */
+}
+
+.icon-wrapper {
+  background-color: white;
+  color: #28a745; /* Green icon */
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0; /* Prevent shrinking on small screens */
+  margin-left: 20px; /* Space between icon and text */
+}
+
+.contact-link {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.contact-link:hover {
+  color: #e2e6ea; /* Lighter white on hover */
+}
+
+.map-container {
+  width: 100%;
+  height: 220px; /* Slightly taller map */
+  border-radius: 15px; /* Rounded corners for map */
+  overflow: hidden;
+  margin-top: auto; /* Pushes map to the bottom if content is short */
+  border: 2px solid white; /* White border around the map */
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.contact-form-card {
+  background-color: #ffffff; /* White background for contact form */
+  border-radius: 50px; /* Rounded corners */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Stronger shadow, slightly less than green card */
+  padding: 30px !important; /* Override Bootstrap's p-4 */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Center content vertically */
+}
+
+.contact-form-intro {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.contact-form-card .form-control {
+  background-color: #f7f7f7; /* Light grey background for inputs */
+  border: 1px solid #e0e0e0; /* Lighter border */
+  border-radius: 20px; /* More rounded inputs */
+  padding: 15px 20px; /* More padding inside inputs */
+  font-size: 1.05rem;
+  color: #333;
+}
+
+.contact-form-card .form-control::placeholder {
+  color: #999;
+}
+
+.contact-form-card .form-control:focus {
+  border-color: #28a745; /* Green border on focus */
+  box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25); /* Green shadow on focus */
+}
+
+.btn-submit-request {
+  background-color:#07C17D;
+  color: white;
+  border-radius: 30px; /* Rounded button */
+  padding: 12px 25px;
+  width: 177px;
+  height: 55px;
+  /* margin-right: 34rem; */
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+  text-decoration: none; /* Remove underline for anchor tag */
+  display: block; /* Make it a block element to take full width */
+  text-align: center; /* Center text inside */
+}
+
+.btn-submit-request:hover {
+  background-color: #218838; /* Darker green on hover */
+  transform: translateY(-2px); /* Slight lift effect */
+  color: white; /* Ensure text color remains white on hover */
+}
+/* Responsive adjustments */
+@media (max-width: 991.98px) { /* Medium devices (tablets) and smaller */
+  .contact-info-col,
+  .contact-form-col {
+      margin-bottom: 20px; /* Add space between stacked columns */
+      padding: 0 15px; /* Remove excessive column padding if any */
+  }
+  .contact-info-card,
+  .contact-form-card {
+      height: auto !important; /* Allow height to adjust on smaller screens */
+  }
+  .contact-info-card {
+      margin-bottom: 20px; /* Add space below contact info on small screens */
+  }
+}
+
+@media (max-width: 767.98px) { /* Small devices (phones) and smaller */
+  .contact-info-card h4 {
+      font-size: 1.5rem; /* Smaller heading on small screens */
+  }
+  .contact-list li {
+      font-size: 0.95rem; /* Smaller text for list items */
+  }
+  .map-container {
+      height: 180px; /* Shorter map on small screens */
+  }
+  .contact-form-intro {
+      font-size: 1rem; /* Smaller intro text */
+  }
+  .contact-form-card .form-control {
+      padding: 12px 15px; /* Less padding for inputs */
+      font-size: 1rem;
+  }
+  .btn-submit-request {
+      font-size: 1.1rem; /* Smaller button text */
+      padding: 10px 20px;
+  }
+}
+
+
+
+
+
+
+.consult-box {
+  background-color: #F0FFF9;
+}
+
+.consult-btn {
+  background-color: #00b894;
+  color: white;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+.consult-btn:hover {
+  background-color: #019874;
+}
+
+.crown-wrapper {
+  width: 306px;
+  height: 165px;
+  /* background-color: #F0FFF9; */
+  /* border-radius: 50%; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-32.12deg);
+}
+.text-secondary-1{
+  font-size: 22px;
+  line-height: 100%;
+  font-weight: 500;
+}
+
+.crown-img {
+  width: 80%;
+  height: auto;
+}
+  
+
+.a-fotter-1{
+  text-decoration: none;
+  color: white;
+}
+
+
+.a-fotter-2{
+  text-decoration: none;
+  color: #00b894;
+}
+
+
+/* 
+body {
+  font-family: 'Tahoma', sans-serif;
+  background: #f4f4f4;
+  padding: 30px;
+  text-align: right;
+  direction: rtl;
+} */
+
+.article-box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 700px;
+  margin: 0 auto;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.article-image-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.article-main-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.article-description {
+  font-size: 15px;
+  color: #333;
+  line-height: 2;
+  margin-bottom: 30px;
+}
+
+.custom-btn-buy {
+  display: block;
+  text-align: center;
+  background-color: #28a745;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.custom-btn-buy:hover {
+  background-color: #218838;
+}
+
+
+
+
+
+
+
+/* body {
+    font-family: Arial, sans-serif; 
+    direction: rtl; 
+    text-align: right;
+} */
+
+/* برای ریسپانسیو کردن و قرار دادن کارت در مرکز صفحه */
+.upload-card-container {
+  max-width: 900px; /* حداکثر عرض کارت */
+  margin: 20px auto; /* کمی فاصله از بالا و پایین */
+  padding: 15px; /* پدینگ برای فواصل داخلی */
+}
+
+.upload-card {
+  border-radius: 8px;
+  overflow: hidden; /* برای اطمینان از اعمال border-radius به محتوا */
+}
+
+.card-header {
+  padding: 1rem 1.5rem;
+}
+
+.drop-area {
+  border: 2px dashed #dee2e6; /* رنگ خاکستری روشن */
+  min-height: 250px; /* حداقل ارتفاع برای فضای کشیدن و رها کردن */
+  transition: all 0.3s ease-in-out;
+}
+
+.drop-area:hover {
+  border-color: #0d6efd; /* رنگ آبی هنگام هاور */
+  background-color: #e9f5ff; /* پس زمینه آبی روشن هنگام هاور */
+}
+
+.drop-area i {
+  color: #adb5bd; /* رنگ آیکون ابر */
+}
+
+.drop-area a {
+  color: #0d6efd; /* رنگ لینک مرور کنید */
+  font-weight: bold;
+}
+
+.nav-tabs .nav-link {
+  color: #6c757d; /* رنگ تب‌های غیرفعال */
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+}
+
+.nav-tabs .nav-link.active {
+  color: #0d6efd; /* رنگ تب فعال */
+  border-bottom-color: #0d6efd; /* خط زیر تب فعال */
+  background-color: transparent;
+  font-weight: bold;
+}
+
+.nav-tabs .nav-link:hover {
+  border-color: transparent transparent #dee2e6; /* خط زیرین هنگام هاور */
+}
+
+.form-label {
+  font-weight: 500;
+  color: #343a40;
+}
+
+.form-control,
+.form-select {
+  border-radius: 5px;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+}
+
+.upload-btn {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.cancel-btn {
+  color: #6c757d;
+  background-color: transparent;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+}
+
+.cancel-btn:hover {
+  color: #0d6efd;
+}
+
+
+@media (min-width: 1200px) {
+  .upload-card-container {
+      max-width: 900px;
+  }
+}
+
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .upload-card-container {
+      max-width: 800px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .upload-card-container {
+      max-width: 700px;
+  }
+  .drop-area {
+      min-height: 200px;
+  }
+}
+
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .upload-card-container {
+      max-width: 500px;
+  }
+  .drop-area {
+      min-height: 180px;
+  }
+  .col-lg-6 {
+      flex: 0 0 100%; 
+      max-width: 100%;
+  }
+  
+}
+
+
+@media (max-width: 575.98px) {
+  .upload-card-container {
+      width: 95%;
+      margin: 10px auto;
+      padding: 10px;
+  }
+  .card-header h5 {
+      font-size: 1.1rem;
+  }
+  .drop-area {
+      min-height: 150px;
+      padding: 1rem;
+  }
+  .drop-area p {
+      font-size: 0.9rem;
+  }
+  .drop-area i {
+      font-size: 2.5em !important;
+  }
+  .nav-link {
+      font-size: 0.85rem !important;
+      padding: 0.5rem 0.75rem !important;
+  }
+  .form-label, .form-control, .form-select {
+      font-size: 0.85rem;
+      padding: 0.65rem 0.8rem;
+  }
+  .upload-btn, .cancel-btn {
+      padding: 0.6rem 1.2rem;
+      font-size: 0.9rem;
+  }
+  .col-lg-6 {
+      flex: 0 0 100%; /* Make them full width on extra small screens */
+      max-width: 100%;
+  }
+  .portfolio-left{
+
+    display: none;
+  }
+}
+.afzodan-maghale-but{
+  text-decoration: none;
+  color: white;
+}
+
+
+@media (min-width: 768px) {
+  .crown-img {
+        margin-left: 9rem;
+  }
+}
+
+
+@media( max-width : 576px ){
+  .image-placeholder-section {
+    width: 30rem;
+    height: 20rem;
+  }
+}
+@media(min-width : 577px ) and (max-width: 768px){
+   .image-placeholder-section {
+    width: 46rem;
+    height: 20rem;
+  }
+}
+
+@media(min-width : 769px ) and (max-width: 992px){
+ 
+  .image-placeholder-section {
+     width: 60rem;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199.98px){
+  .image-placeholder-section {
+     width: 60rem;
+  }
+}
+
+
+
+@media( max-width : 576px ){
+  .floating-obj-1{
+    top: 28rem;
+    left: 15rem;
+  }
+  .col-auto {
+    /* display: inline; */
+    /* width: 0; */
+    margin-left: 10rem;
+  }
+  .all-articles-box {
+    margin-top: 63rem;
+  }
+}

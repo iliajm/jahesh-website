@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آپلود فایل و مقاله</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="">
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="./image/Jahesh_Logo1 2 (1).svg" alt="لوگو" height="40">
+          </a>
+    
+          <!-- Toggle button for mobile -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+    
+          <!-- Navbar links -->
+          <div class="collapse navbar-collapse justify-content-between" id="mainNavbar">
+            <ul class="navbar-nav mb-2 mb-lg-0 d-flex gap-lg-4 gap-2 align-items-center mx-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">صفحه اصلی</a></li>
+              <li class="nav-item"><a class="nav-link" href="khadamat.html">خدمات</a></li>
+              <li class="nav-item"><a class="nav-link" href="nemone kar ha.html">نمونه کار ها</a></li>
+              <li class="nav-item"><a class="nav-link" href="weblog.html">وبلاگ</a></li>
+              <li class="nav-item"><a class="nav-link" href="darbarema.html">درباره ما</a></li>
+              <li class="nav-item"><a class="nav-link" href="ertebatbama.html">ارتباط باما</a></li>
+            </ul>
+    
+            <div class="d-flex justify-content-center btn-moshavere">
+              <button class="head-btn btn btn-success"><a class="a-vorod-sabtnam" href="vorod.html">ورود</a>/ <a class="a-vorod-sabtnam" href="sabt-nam.html">ثبت نام</a> </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+    <div class="container upload-card-container">
+        <div class="card shadow-sm upload-card">
+            <div class="card-header bg-white d-flex justify-content-between align-items-center border-bottom-0">
+                <h5 class="mb-0">آپلود فایل</h5>
+                <button type="button" class="btn-close" aria-label="بستن"></button>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-lg-6 col-md-12 mb-3 mb-lg-0">
+                        <div class="drop-area d-flex flex-column align-items-center justify-content-center text-center p-4 h-100 border rounded-3 bg-light">
+                            <i class="fa-solid fa-cloud-arrow-up fa-3x text-muted mb-3"></i>
+                            <p class="mb-1">فایل‌ها را برای آپلود به اینجا بکشید و رها کنید</p>
+                            <p class="mb-0">یا <a href="#" class="text-decoration-none">مرور کنید</a></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-12">
+                        <ul class="nav nav-tabs mb-3" id="myTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="options-tab" data-bs-toggle="tab" data-bs-target="#options" type="button" role="tab" aria-controls="options" aria-selected="true">گزینه‌ها</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="description-tab" data-bs-toggle="tab" data-bs-target="#description" type="button" role="tab" aria-controls="description" aria-selected="false">توضیحات</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="advanced-tab" data-bs-toggle="tab" data-bs-target="#advanced" type="button" role="tab" aria-controls="advanced" aria-selected="false">پیشرفته</button>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="myTabContent">
+                            <div class="tab-pane fade show active" id="options" role="tabpanel" aria-labelledby="options-tab">
+                                <div class="mb-3">
+                                    <label for="uploaderName" class="form-label">نام وارد کننده مقاله</label>
+                                    <input type="text" class="form-control" id="uploaderName" placeholder="نام کاربری خود را وارد کنید">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="notifyByEmail" class="form-label">اطلاع‌رسانی از طریق ایمیل</label>
+                                    <select class="form-select" id="notifyByEmail">
+                                        <option selected>هیچ‌کس</option>
+                                        <option value="1">فقط من</option>
+                                        <option value="2">همه اعضای پروژه</option>
+                                    </select>
+                                </div>
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-6">
+                                        <label for="category" class="form-label">دسته‌بندی</label>
+                                        <select class="form-select" id="category">
+                                            <option selected>هیچ‌کدام</option>
+                                            <option value="1">مقالات علمی</option>
+                                            <option value="2">اسناد پروژه</option>
+                                            <option value="3">تصاویر</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="privacy" class="form-label">حریم خصوصی</label>
+                                        <select class="form-select" id="privacy">
+                                            <option selected>همه اعضای پروژه</option>
+                                            <option value="1">فقط من</option>
+                                            <option value="2">فقط مدیران</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <p class="text-muted small">هیچ‌کس از آپلود این فایل مطلع نخواهد شد.</p>
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" value="" id="sendCopy">
+                                    <label class="form-check-label" for="sendCopy">
+                                        یک کپی برای من ارسال شود
+                                    </label>
+                                </div>
+                                <div class="d-flex justify-content-end align-items-center gap-2 mt-4">
+                                    <button type="button" class="btn btn-primary upload-btn">آپلود فایل‌ها</button>
+                                    <button type="button" class="btn btn-light cancel-btn">لغو</button>
+                                </div>
+                                <p class="text-muted small mt-3 text-start">مشکل دارید؟ <a href="#" class="text-decoration-none">آپلودر پایه</a> را امتحان کنید.</p>
+                            </div>
+                            <div class="tab-pane fade" id="description" role="tabpanel" aria-labelledby="description-tab">
+                                <p>اینجا محتوای تب توضیحات قرار می‌گیرد.</p>
+                            </div>
+                            <div class="tab-pane fade" id="advanced" role="tabpanel" aria-labelledby="advanced-tab">
+                                <p>اینجا محتوای تب پیشرفته قرار می‌گیرد.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="footer-section py-5">
+        <div class="container">
+        <div class="row justify-content-center">
+        
+        <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 order-lg-2">
+        <div class="card about-card h-100 p-4">
+        <h5 class="card-title text-center mb-3">درباره جهش</h5>
+        <p class="card-text text-justify">
+        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد. لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در ستون.
+        </p>
+        <div class="social-icons text-center mt-3">
+        <a href="#" class="social-icon-link me-2"> <img src="./image/Group-1(5).svg" alt=""></a>
+        <a href="#" class="social-icon-link me-2"><img src="./image/Group-2(6).svg" alt=""></a>
+        <a href="#" class="social-icon-link me-2"><img src="./image/Group-4(4).svg" alt=""></a>
+        <a href="#" class="social-icon-link"><img src="./image/Group-3(3).svg" alt=""></a>
+        </div>
+        </div>
+        </div>
+        
+        
+        
+        
+        
+        <div class="col-lg-8 col-md-12 order-lg-1">
+        <div class="green-background-section p-4 h-100">
+        <div class="row">
+        <div class="col-md-4 col-sm-6 mb-4 mb-md-0">
+        <h6 class="section-title mb-3">آدرس ما</h6>
+        <ul class="list-unstyled footer-list">
+        <li>سعادت‌آباد، بالاتر از میدان کاج، بلوار بهزاد، نبش کوچه باستان، پلاک ۲</li>
+        <li>شرکت هارمونی (کنتات)</li>
+        </ul>
+        </div>
+        
+        <div class="col-md-4 col-sm-6 mb-4 mb-md-0">
+        <h6 class="section-title mb-3">آژانس جهش</h6>
+        <ul class="list-unstyled footer-list">
+       <a class="a-fotter-1" href="khadamat.html"> خدمات ما</a> 
+        <li>وبلاگ</li>
+        <li>درباره ما</li>
+        <li>نمونه کارها</li>
+        <li>مقالات</li>
+        </ul>
+        </div>
+        
+        <div class="col-md-4 col-sm-12">
+        <h6 class="section-title mb-3">خدمات ما</h6>
+        <ul class="list-unstyled footer-list">
+        <li>طراحی سایت شرکتی</li>
+        <li>طراحی بنر تبلیغاتی</li>
+        <li>تبلیغات در شبکه‌های اجتماعی</li>
+        <li>طراحی UI/UX</li>
+        <li>ساخت تیزر تبلیغاتی</li>
+        </ul>
+        </div>
+        </div>
+        
+        <div class="contact-info mt-4 p-3 d-flex flex-column flex-sm-row align-items-center justify-content-center justify-content-sm-between">
+        <div class="d-flex align-items-center mb-3 mb-sm-0">
+        <img src="./image/Group-4(4).svg" alt="Logo" class="contact-logo me-3">
+        <span class="email-text">jaheeh.agency@gmail.com</span>
+        </div>
+        <div class="d-flex align-items-center">
+        <i class="fas fa-phone-alt phone-icon me-2"></i>
+        <span class="phone-text">۰۲۱۶۷۱۵۸۵۶</span>
+        </div>
+        </div>
+        </div>
+        </div>
+        </div>
+        </div>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
